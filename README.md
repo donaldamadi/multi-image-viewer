@@ -31,7 +31,7 @@ Add the package to your project:
 
 ```yaml
 dependencies:
-  multi_image_layout: ^1.0.0
+  multi_image_layout: ^2.0.0
 ```
 
 Import it:
